@@ -27,7 +27,7 @@ const Services = () => {
         }
     ]
     return (
-        <div id="Services" className='relative flex flex-col gap-5 items-center justify-center pt-19 max-sm:pt-14 dark:bg-black'>
+        <div id="Services" className='relative flex flex-col gap-5 items-center justify-center pt-19 max-sm:pt-14 dark:bg-black text-gray-700' >
             
             <img src={Images.bgImage2} alt="" className='absolute -top-110 -left-70 dark:hidden -z-1' />
 
