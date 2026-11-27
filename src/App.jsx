@@ -4,6 +4,7 @@ import Hero from './components/hero'
 import Trustedby from './components/Trustedby'
 import Services from './components/Services'
 import OurWork from './components/OurWork'
+import Teams from './components/Teams'
 
 const App = () => {
   const [theme,setTheme] = useState(localStorage.getItem('theme') ? localStorage.getItem('theme') : 'light')
@@ -14,6 +15,7 @@ const App = () => {
       <Trustedby></Trustedby>
       <Services></Services>
       <OurWork/>
+      <Teams/>
     </div>
   )
 }
