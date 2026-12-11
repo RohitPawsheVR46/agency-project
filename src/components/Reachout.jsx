@@ -30,7 +30,7 @@ const Reachout = () => {
 
   };
   return (
-    <div className='flex flex-col gap-6 px-5 items-center sm:px-25 md:px-34 pt-30 dark:text-white dark:bg-black text-gray-700'>
+    <div id='contact-us' className='flex flex-col gap-6 px-5 items-center sm:px-25 md:px-34 pt-30 dark:text-white dark:bg-black text-gray-700'>
       <Title title='Reach out to us' description='From strategy to execution, we craft digital solutions that move your business forward.' />
 
       <div>

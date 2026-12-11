@@ -46,8 +46,8 @@ const Navbar = ({ theme, setTheme }) => {
 
         <a href="/" className='sm:hover:border-b'>Home</a>
         <a href="#Services" className='sm:hover:border-b'>Services</a>
-        <a href="/" className='sm:hover:border-b'>Our Work</a>
-        <a href="/" className='sm:hover:border-b'>Contact Us</a>
+        <a href="#our-work" className='sm:hover:border-b'>Our Work</a>
+        <a href="#contact-us" className='sm:hover:border-b'>Contact Us</a>
       </div>
 
       <div className='sm:flex sm:gap-4 sm:items-center sm:justify-center max-sm:flex gap-4'>

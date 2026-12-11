@@ -20,7 +20,7 @@ const OurWork = () => {
     }
   ]
   return (
-    <div className='flex flex-col gap-6 px-5 items-center sm:px-25 md:px-34 pt-30 dark:text-white dark:bg-black text-gray-700'>
+    <div id='our-work' className='flex flex-col gap-6 px-5 items-center sm:px-25 md:px-34 pt-30 dark:text-white dark:bg-black text-gray-700'>
       <Title title='Our latest work' description='From strategy to execution, we craft digital solutions that move your business forward. ' />
 
       <div className='grid sm:grid-cols-2 lg:grid-cols-3 w-full max-w-5xl gap-6'>
