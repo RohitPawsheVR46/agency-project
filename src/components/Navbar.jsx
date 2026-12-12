@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react'
 import Images from '../assets/assets'
 import Themetogglebtn from './Themetogglebtn'
+import { motion } from "motion/react"
 
 const Navbar = ({ theme, setTheme }) => {
   const [openSidebar, setOpenSidebar] = useState(true)
@@ -30,7 +31,12 @@ const Navbar = ({ theme, setTheme }) => {
   }, [theme])
 
   return (
-    <div className='flex justify-between items-center sm:pt-5 sm:px-40 sticky z-20 py-4 top-0 bg-white/70 dark:bg-black backdrop-blur-xl'>
+    <motion.div
+    initial={{opacity: 0, y:-50}}
+    animate={{opacity: 1, y:0}}
+    transition={{duration:0.6, ease:'easeOut'}}
+    
+     className='flex justify-between items-center sm:pt-5 sm:px-40 sticky z-20 py-4 top-0 bg-white/70 dark:bg-black backdrop-blur-xl'>
 
       <img src={theme === 'dark' ? Images.logo_dark : Images.logo} alt=""
         className='w-32 sm:w-40 z-20 ' />
@@ -62,7 +68,7 @@ const Navbar = ({ theme, setTheme }) => {
           <img src={Images.arrow_icon} width={14} alt="" />
         </a>
       </div>
-    </div>
+    </motion.div>
   )
 }
 
