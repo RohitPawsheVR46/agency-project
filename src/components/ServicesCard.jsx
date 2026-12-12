@@ -1,3 +1,4 @@
+import { motion } from "motion/react"
 import React, { useRef, useState } from 'react'
 
 const ServicesCard = (services) => {
@@ -11,7 +12,13 @@ const ServicesCard = (services) => {
     }
 
     return (
-        <div className='relative overflow-hidden max-w-lg m-2 sm:m-4 rounded-xl border border-gray-200 dark:border-gray-700 shadow-2xl shadow-gray-100 dark:shadow-white/10 ' onMouseEnter={()=>{
+        <motion.div 
+        initial={{opacity:0, y:20}}
+        whileInView={{opacity:1, y:0}}
+        viewport={{once:true}}
+        transition={{duration:0.5 , delay: services.index * 0.2}}
+
+        className='relative overflow-hidden max-w-lg m-2 sm:m-4 rounded-xl border border-gray-200 dark:border-gray-700 shadow-2xl shadow-gray-100 dark:shadow-white/10 ' onMouseEnter={()=>{
            setvisible(true)
         }}
         onMouseLeave={()=>{
@@ -32,7 +39,7 @@ const ServicesCard = (services) => {
                     <p className='text-sm mt-2 dark:text-white'>{services.description}</p>
                 </div>
             </div>
-        </div>
+        </motion.div>
     )
 }
 
