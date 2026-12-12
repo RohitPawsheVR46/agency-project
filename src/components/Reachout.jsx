@@ -1,6 +1,7 @@
 import React from 'react'
 import Title from './Title'
 import assets from '../assets/assets'
+import { motion } from "motion/react"
 import toast from 'react-hot-toast'
 
 const Reachout = () => {
@@ -30,11 +31,22 @@ const Reachout = () => {
 
   };
   return (
-    <div id='contact-us' className='flex flex-col gap-6 px-5 items-center sm:px-25 md:px-34 pt-30 dark:text-white dark:bg-black text-gray-700'>
+    <motion.div 
+    initial="hidden"
+    whileInView="visible"
+    viewport={{once:true}}
+    
+    id='contact-us' className='flex flex-col gap-6 px-5 items-center sm:px-25 md:px-34 pt-30 dark:text-white dark:bg-black text-gray-700'>
       <Title title='Reach out to us' description='From strategy to execution, we craft digital solutions that move your business forward.' />
 
       <div>
-        <form action="" onSubmit={onSubmit} className='grid max-sm:grid-cols-1 grid-cols-2 max-sm:gap-4 gap-8'>
+        <motion.form 
+        initial={{opacity:0, y:40}}
+        whileInView={{opacity:1, y:0}}
+        viewport={{once:true}}
+        transition={{duration:0.4}}
+
+        action="" onSubmit={onSubmit} className='grid max-sm:grid-cols-1 grid-cols-2 max-sm:gap-4 gap-8'>
           <div>
             <p className='mb-2 text-sm font-medium'>Enter your name</p>
             <div className='flex pl-3 rounded-lg border border-gray-300 dark:border-gray-600'>
@@ -57,9 +69,9 @@ const Reachout = () => {
           </div>
 
           <button type='submit' className='w-max flex items-center gap-2 bg-primary cursor-pointer transition-all duration-200 px-8 py-3 rounded-full text-xl hover:scale-95 border dark:border-gray-600 text-white'>Submit <img src={assets.arrow_icon} alt="" className='w-4' /></button>
-        </form>
+        </motion.form>
       </div>
-    </div>
+    </motion.div>
   )
 }
 
