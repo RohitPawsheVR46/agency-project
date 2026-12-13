@@ -1,16 +1,57 @@
-# React + Vite
+# Agency Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive digital agency landing page built with React and Vite. The site introduces the agency, showcases its services and selected work, presents the team, and lets visitors send a contact message.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Services, client logos, portfolio, team, and contact sections
+- Light and dark theme toggle
+- Scroll-triggered animations powered by Motion
+- Contact form submissions through [Web3Forms](https://web3forms.com/)
+- Responsive layout styled with Tailwind CSS
 
-## React Compiler
+## Tech stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React 19
+- Vite
+- Tailwind CSS 4
+- Motion
+- React Hot Toast
 
-## Expanding the ESLint configuration
+## Getting started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- Node.js (LTS recommended)
+- npm
+
+### Install and run
+
+```bash
+npm install
+npm run dev
+```
+
+Vite prints the local development URL in the terminal.
+
+## Available scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the local development server with hot reload. |
+| `npm run build` | Create a production build in `dist/`. |
+| `npm run preview` | Preview the production build locally. Run `npm run build` first. |
+| `npm run lint` | Check the project with ESLint. |
+
+## Project structure
+
+```text
+src/
+  assets/       Images, icons, logos, and asset data
+  components/   Page sections and reusable UI components
+  App.jsx       Landing page composition and theme state
+  main.jsx      React entry point
+  index.css     Global styles and Tailwind CSS setup
+public/         Static files served directly by Vite
+```
+
